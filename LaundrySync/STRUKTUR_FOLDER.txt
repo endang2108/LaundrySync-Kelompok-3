@@ -1,0 +1,18 @@
+LaundrySync/
+├── client-tier/                  # Swing + MVC + SwingWorker
+│   └── src/main/java/com/laundrysync/client/
+│       ├── config/
+│       ├── controller/
+│       ├── model/
+│       ├── network/
+│       └── view/
+├── application-tier/             # HTTP server + Service + DAO + JDBC
+│   └── src/main/java/com/laundrysync/server/
+│       ├── config/
+│       ├── dao/
+│       ├── http/
+│       ├── model/
+│       ├── service/
+│       └── util/
+└── data-tier/
+    └── laundry_sync.sql

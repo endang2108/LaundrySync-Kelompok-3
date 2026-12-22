@@ -1,0 +1,13 @@
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\config\Database.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\dao\CustomerDAO.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\dao\DashboardDAO.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\dao\UserDAO.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\http\ApiServer.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\MainServer.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\model\Customer.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\model\DashboardSummary.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\model\User.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\service\CustomerService.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\service\DashboardService.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\service\UserService.java
+C:\laragon\www\LaundrySync\application-tier\src\main\java\com\laundrysync\server\util\PasswordUtil.java
